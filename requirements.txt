@@ -1,0 +1,4 @@
+# 主脚本依赖由 So-VITS-SVC 整合包的 workenv 提供，一般无需单独安装。
+# 若要在独立 Python 环境使用素材分析工具，至少需要：
+numpy
+soundfile

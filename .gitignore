@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 模型与音频产物（绝不入库）
+*.pth
+*.pt
+*.onnx
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.mp4
+*.mov
+*.mkv
+
+# 整合包运行时目录
+models/
+logs/
+dataset/
+dataset_raw/
+results/
+separated/
+filelists/
+raw/
+_svc_work/
+pre_trained_model/
+uvr5_models/
+mdx_model_data/
+
+# 日志与系统文件
+*.log
+Thumbs.db
+.DS_Store
